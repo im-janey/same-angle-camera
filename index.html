@@ -209,7 +209,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border:0;border-radiu
     <div class="count" id="count"></div>
     <button class="btn" id="b-start">카메라 켜기</button>
     <a class="btn sec" id="b-proto" href="https://claude.ai/artifact/XB2Cu7iEHfnvipFfQ1E9pm">프로토타입으로 돌아가기</a>
-    <div class="note">연습용이에요. 환자 사진은 찍지 마세요.<br>사진은 이 기기의 이 브라우저 안에만 저장되고, 어디로도 보내지 않아요.</div>
+    <div class="note">사진은 이 기기의 이 브라우저 안에만 저장되고, 어디로도 보내지 않아요.</div>
   </div>
 </section>
 
@@ -712,7 +712,6 @@ var Reg = RegFactory();
       .then(function () {
         S.camOn = true; show('cam');
         listenTilt(); // 허락이 필요 없는 폰(안드로이드 등)은 바로 값이 들어온다
-        if (!S.noted) { S.noted = true; setTimeout(function () { if (S.camOn && !$('#sheet').classList.contains('on')) toast('연습용이에요 · 환자 사진은 찍지 마세요', 3600); }, 500); }
       })
       .catch(function (e) {
         var n = e && e.name;
